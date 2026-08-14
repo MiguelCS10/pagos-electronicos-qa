@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper local files
+.mvn/wrapper/maven-wrapper.jar

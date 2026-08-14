@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite">
+    <test name="Mock API Contract Regression">
+        <classes>
+            <class name="api.PaymentApiContractTest"/>
+        </classes>
+    </test>
+    <test name="UI And E2E Regression Pending Real Environment" enabled="false">
+        <classes>
+            <class name="tests.CardRegistrationUiTest"/>
+            <class name="tests.PaymentUiTest"/>
+            <class name="tests.PaymentE2eTest"/>
+            <class name="regression.RegressionSuiteMarkerTest"/>
+        </classes>
+    </test>
+</suite>
